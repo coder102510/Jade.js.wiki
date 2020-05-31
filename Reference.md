@@ -1,5 +1,5 @@
 # Jade.JS Method Reference
-## DOM Methods:
+### DOM Methods:
 `$(_elem_)` Query Selector\
 `$d(_elem_)` ID Selector\
 `$c(_elem_)` Class Selector\
@@ -10,14 +10,14 @@
 `$appendNode(_node_)` Appends the `node` as a child to the body element.\
 `$empty(_elem_)` Empties the element selected by the `elem` parameter.\
 
-## CSS:
+### CSS:
 
 `$style(_elem_, _propname_, _valofprop_)` Sets `style.propname` of `elem` to `valofprop`. \
 `$addClass(_elem_, _optional amount of classnames_)` Adds classes of `elem` with the name of `optional amount of classnames`. \
 `$removeClass(_elem_, _optional amount of classnames_)` Removes classes of `elem` with the name of `optional amount of classnames`. \
 `$toggleClass(_elem_, _optional amount of classnames_)` Toggles classes of `elem` with the name of `optional amount of classnames`. \
 
-## Classes ### (to use them, use the `new` keyword and assign them to a variable):
+### Classes (to use them, use the `new` keyword and assign them to a variable):
 
 `$SelectAndExecute(_elem_, _event_, _function_)` Gives `elem` the event `event` and when the event happens, `function` get executed. \ 
 `$SelectAndExecute(_elem_, _event-functionobj_)` Same as above, but for `_event-functionobj_`, it has to be an object with the properties `events` and `functions`. They both have to be arrays. For the first event, the first function is executed, and for the second event the second function and so on. You use it to attach multiple events to the same element \  
@@ -25,7 +25,7 @@
 `var sel = new SelectAndExecute("#id", "load", function() { console.log(" Content Loaded!") });` \
 `sel.finish();`
 
-## AJAX:
+### AJAX:
 
 
 
