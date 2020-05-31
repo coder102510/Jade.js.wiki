@@ -12,10 +12,15 @@
 
 ## CSS:
 
-
+`$style(_elem_, _propname_, _valofprop_)` Sets `style.propname` of `elem` to `valofprop`. \
+`$addClass(_elem_, _optional amount of classnames_)` Adds classes of `elem` with the name of `optional amount of classnames`. \
+`$removeClass(_elem_, _optional amount of classnames_)` Removes classes of `elem` with the name of `optional amount of classnames`. \
+`$toggleClass(_elem_, _optional amount of classnames_)` Toggles classes of `elem` with the name of `optional amount of classnames`. \
 
 ## Classes:
 
+`$SelectAndExecute(_elem_, _event_, _function_)` Gives `elem` the event `event` and when the event happens, `function` get executed. \ 
+`$SelectAndExecute(_elem_, _event-functionobj_)` Same as above, but for `_event-functionobj_`, it has to be an object with the properties `events` and `functions`. They both have to be arrays. For the first event, the first function is executed, and for the second event the second function and so on. You use it to attach multiple events to the same element \  
 
 
 ## AJAX:
