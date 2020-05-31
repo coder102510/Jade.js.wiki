@@ -1,1 +1,1 @@
-Welcome to the Jade.js wiki!
+Go to the reference page for actual details concerning JadeJS. ------------->
