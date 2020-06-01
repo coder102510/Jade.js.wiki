@@ -27,7 +27,10 @@
 
 ### AJAX:
 
-
+`fetchFile(_url_, _options_)` Fetches `url` with `options`, which has to be an object. \ 
+`options` possible properties: method, async, data, setCSP, setScriptNonce, JS. \
+method is the XMLHttpRequest method, async is the XMLHttpRequest async parameter, data is the XMLHttpRequest data. setCSP sets CSP for the document, setScriptNonce sets the nonce of the script being used, JS is a boolean, which determines if the responseText is JS. `true` if it is JS, and `false` if not. The JS should be wrapped in a function. \
+`$.ajax({})` Almost exactly the same as JQuery.ajax({}). It has the same properties as fetchFile.    
 
 ## Error Handling:
 
@@ -43,7 +46,8 @@
 
 ## Misc:
 
-
-
+`$slideshow(_cont_, _ms_, _cb_)` Runs image slideshow with `cont` class and transitions in `ms`. Also, there is a callback. \ 
+If you assign $slideshow() to a variable, you can use the variablename.next() and variablename.previous() methods to transition between slides. \
+`$typeEffect(_txt_, _ms_, _cont_)` Writes `txt` in `ms` inside of `cont` \
 
   
