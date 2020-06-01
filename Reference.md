@@ -19,7 +19,7 @@
 
 ### Classes (to use them, use the `new` keyword and assign them to a variable):
 
-`$SelectAndExecute(_elem_, _event_, _function_)` Gives `elem` the event `event` and when the event happens, `function` get executed. \
+`$SelectAndExecute(_elem_, _event_, _function_)` Gives `elem` the event `event` and when the event happens, `function` gets executed. \
 `$SelectAndExecute(_elem_, _event-functionobj_)` Same as above, but for `_event-functionobj_`, it has to be an object with the properties `events` and `functions`. \ 
 They both have to be arrays.  
 For the first event, the first function is executed, and for the second event the second function and so on. \ 
