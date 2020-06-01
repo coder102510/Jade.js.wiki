@@ -53,6 +53,6 @@ method is the XMLHttpRequest method, async is the XMLHttpRequest async parameter
 
 `$slideshow(_cont_, _ms_, _cb_)` Runs image slideshow with `cont` class and transitions in `ms`. Also, there is a callback. \
 If you assign $slideshow() to a variable, you can use the variablename.next() and variablename.previous() methods to transition between slides. \
-`$typeEffect(_txt_, _ms_, _cont_)` Writes `txt` in `ms` inside of `cont`. \
+`$typeEffect(_txt_, _ms_, _cont_)` Writes `txt` in `ms` inside of `cont`. 
 
   
